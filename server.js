@@ -60,7 +60,7 @@ process.on('SIGINT', () => {
   })
 })
 
-process.on('SIGTERM', () => {
+process.on('SIGTERM',, () => {
   console.log('Received SIGTERM. Closing server...')
   server.close(() => {
     console.log('Server closed. Exiting process...')
